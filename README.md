@@ -1,4 +1,4 @@
-# Disney Infinity 1.0  (Wii U) replacement NEX server
+# Disney Infinity 2.0 (Wii U) replacement NEX server
 This server only includes the NEX servers that were hosted by Nintendo (authentication and secure). **This does not include the Disney APIs.**
 
 ## Compiling
@@ -7,7 +7,7 @@ This server only includes the NEX servers that were hosted by Nintendo (authenti
 Install [Go](https://go.dev/doc/install) and [git](https://git-scm.com/downloads), then clone and enter the repository
 
 ```bash
-$ git clone https://github.com/BDMCGaming/disney-infinity-3-nex
+$ git clone https://github.com/BDMCGaming/disney-infinity-2-nex
 $ cd disney-infinity-2-nex
 ```
 
@@ -68,7 +68,7 @@ All configuration options are handled via environment variables
 
 | Name                                      | Description                                                                                     | Required                                      |
 |-------------------------------------------|-------------------------------------------------------------------------------------------------|-----------------------------------------------|
-| `PN_INFINITY2_POSTGRES_URI`               | Fully qualified URI to your Postgres server (Example `postgres://username:password@localhost/disneyINFINITY2?sslmode=disable`)  | Yes                                           |
+| `PN_INFINITY2_POSTGRES_URI`               | Fully qualified URI to your Postgres server (Example `postgres://username:password@localhost/disneyinfinity2?sslmode=disable`)  | Yes                                           |
 | `PN_INFINITY2_AUTHENTICATION_SERVER_PORT` | Port for the authentication server                                                              | Yes                                           |
 | `PN_INFINITY2_SECURE_SERVER_HOST`         | Host name for the secure server (should point to the same address as the authentication server) | Yes                                           |
 | `PN_INFINITY2_SECURE_SERVER_PORT`         | Port for the secure server                                                                      | Yes                                           |
